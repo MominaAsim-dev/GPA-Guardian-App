@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+    href="style.css">
+</head>
+<body>
+ <body id="mainBody">
+    <div class="container" id="inputCard">
+        <!-- Night Mode Moon -->
+        <button onclick="toggleNightMode()" style="background:none; border:none; cursor:pointer; font-size:24px; position:absolute; top:20px; right:20px;">🌙</button>
+        
+        <div class="bear-icon">🐻</div>
+        <h1>GPA Predictor</h1>
+        <p>Enter your course details! ✨</p>
+        
+        <input type="text" id="courseName" placeholder="Course Name (e.g. OOP)">
+        <input type="number" id="marks" placeholder="Expected Marks (0-100)">
+        
+        <!-- Error Message -->
+        <p id="errorMessage" style="color:red; font-size:12px; display:none;">Please enter valid name and marks! 🧸</p>
+        
+        <button onclick="addCourse()">+ Add Course to List</button>
+        
+        <!-- The List Area -->
+        <div id="courseList" style="margin-top: 20px; text-align: left; font-size: 14px;"></div>
+        
+        <hr id="line" style="display:none; margin: 20px 0;">
+        <button id="calcBtn" onclick="calculateFinalGPA()" style="display:none; background-color: #d81b60;">Calculate Total GPA 💖</button>
+    </div>
+
+    <!-- Result Card -->
+    <div class="container" id="resultCard" style="display: none;">
+        <div class="bear-icon" id="resultEmoji">💖</div>
+        <h1 id="resultMessage">Status</h1>
+        <p id="gpaDisplay"></p>
+        <button onclick="goBack()">Start Over</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+    <script src="script.js"></script>
+</body>
+
+<script src="script.js"></script>
+</body>
+<script src="script.js"></script>
+</body>
+</html>

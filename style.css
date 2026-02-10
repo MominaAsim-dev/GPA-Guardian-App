@@ -1,0 +1,63 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #80cbc4; /* The Green Background you wanted! */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 5px solid #00796b; /* Strong teal border */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 320px;
+}
+
+h1 { color: #00796b; }
+
+.bear-icon { font-size: 50px; }
+
+input {
+    padding: 10px;
+    width: 90%;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 2px solid #b2dfdb;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+#courseList p {
+    background: #f0fdfa;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border-left: 4px solid #00796b;
+    margin: 5px 0;
+}
+/* Night Mode Styles */
+.dark-mode {
+    background-color: #004d40 !important; /* Deep dark green */
+}
+
+.dark-mode .container {
+    background-color: #263238; /* Darker card */
+    color: white;
+    border-color: #80cbc4;
+}
+
+.dark-mode h1 { color: #80cbc4; }
